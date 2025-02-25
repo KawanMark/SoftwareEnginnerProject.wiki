@@ -74,8 +74,14 @@ Os principais processos de negócio relacionados são:
 | **Realizar Pagamento**         | Dados de pagamento (cartão, PayPal, etc.).    | Confirmação de pagamento.                   | 1. Cliente insere dados de pagamento. <br> 2. Sistema processa o pagamento.   |
 | **Ativar Plano**               | Confirmação de pagamento.                     | Plano ativado no sistema.                   | 1. Sistema valida o pagamento. <br> 2. Ativa o plano para o cliente.          |
 
+## 3.3. Processo de treinamento e personalizacao do ChatBot:
+### Atores Envolvidos:
+- **Cliente (Empresa/Professor):** Ajusta o ChatBot da meneira desejada.
+- **ChatBot:** Retorna ao cliente como ele ira atender a pessoa.
 
-
+| **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
+|--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
+| **Treinar e personalizacao do ChatBot** | Instrucoes do cliente para o ChatBot | Retorno do ChatBot com as personalizacoes desejadas pelo cliente | 1. Caso haja duvidas o cliente e direcionado para a central de duvidas |
 
                                                    
 Detalhes da tarefa:
