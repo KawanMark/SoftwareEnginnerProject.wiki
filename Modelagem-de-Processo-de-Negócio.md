@@ -81,7 +81,7 @@ Os principais processos de negócio relacionados são:
 
 | **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
 |--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
-| **Criar Conta**    | Dados pessoais do usuario                    | Validacao da conta      |   1,Confirmacao da nova conta. 2. Encaminhamento do usuario para selecionar um plano             |
+| **Criar Conta**    | Dados pessoais do usuario                    | Validacao da conta      |   1.Confirmacao da nova conta. 2. Encaminhamento do usuario para selecionar um plano             |
 | **Treinar e personalizacao do ChatBot** | Instrucoes do cliente para o ChatBot | Retorno do ChatBot com as personalizacoes desejadas pelo cliente | 1. Caso haja duvidas o cliente e direcionado para a central de duvidas |
 
 
