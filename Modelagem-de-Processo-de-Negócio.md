@@ -1,4 +1,4 @@
-# 0. Introduçã:
+# 0. Introdução:
 ![Syndra](https://github.com/user-attachments/assets/86623252-6734-46f7-9707-028caa2decf4)
 
 
