@@ -26,6 +26,19 @@ Os principais processos de negócio relacionados são:
 
 ## 3.2. Processo de Pagamento:
 
+### Atores Envolvidos:
+- **Cliente (Empresa/Professor):** Realiza o pagamento do plano escolhido.
+- **Sistema de Pagamento:** Processa a transação financeira.
+- **Administrativo (Sistema de ChatBot):** Valida o pagamento e ativa o plano.
+
+### Tarefas e Sequência:
+
+| **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
+|--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
+| **Selecionar Plano**           | Escolha do plano pelo cliente.                | Detalhes do plano e valor.                  | 1. Cliente escolhe o plano. <br> 2. Sistema exibe detalhes e valor.           |
+| **Realizar Pagamento**         | Dados de pagamento (cartão, PayPal, etc.).    | Confirmação de pagamento.                   | 1. Cliente insere dados de pagamento. <br> 2. Sistema processa o pagamento.   |
+| **Ativar Plano**               | Confirmação de pagamento.                     | Plano ativado no sistema.                   | 1. Sistema valida o pagamento. <br> 2. Ativa o plano para o cliente.          |
+
 
 
 
