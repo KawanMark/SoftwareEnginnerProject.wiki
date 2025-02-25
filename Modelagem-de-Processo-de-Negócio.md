@@ -1,5 +1,6 @@
 # 0. Introduçã:
-![Logo da SyndraIA](Syndra.png)
+![Syndra](https://github.com/user-attachments/assets/86623252-6734-46f7-9707-028caa2decf4)
+
 
 
 # Bem-vindo à SyndraIA
