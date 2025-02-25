@@ -16,7 +16,7 @@ Os principais processos de negócio relacionados são:
 - **Atendente Humano:** Responsável por resolver problemas que o ChatBot não consegue resolver.
 - **Usuário Final (Cliente/Aluno):** Interage com o ChatBot para tirar dúvidas ou resolver problemas.
 
-### 3.2. Tarefas e Sequência:
+### Tarefas e Sequência:
 
 | **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
 |--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
