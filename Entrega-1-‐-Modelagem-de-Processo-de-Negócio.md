@@ -1,27 +1,37 @@
-# 1. Escolha o tema do seu projeto.
+# 0. Introdução
+
+# 1. Tema.
 O tema do projeto é: Desenvolvimento de um Sistema de Automação de Chatbots para Atendimento ao Cliente e Educação. O sistema permitirá que empresas e educadores criem chatbots personalizados para automatizar atendimento ao cliente, suporte técnico, treinamento de alunos e geração de questões práticas.
 
-# 2.Identifique os processos de negócio relacionados com seu projeto.
+# 2.Processos de Negócio.
 Os principais processos de negócio relacionados são: 
+1. **Processo de Atendimento**: Este processo é responsável por gerenciar as interações entre o ChatBot e os usuários finais (clientes ou alunos), além de lidar com dúvidas, problemas e suporte.
+2. **Processo do Usuário**: Este processo representa as interações dos usuários finais com o ChatBot.
+3. **Processo de Pagamento**: Este processo gerencia as transações financeiras relacionadas à assinatura dos planos do sistema.
 
-#### Processos de negócios:
-1. Processo de Atendimento
-2. Processo de Cliente.
-3. Processo de Administração. 
-4. Processo de Pagamento
+# 3. Modelando os processos de negócio e detalhamento.
+## 1. Processo de Atendimento
+### Atores Envolvidos:
+- **ChatBot:** Responsável por fornecer respostas automáticas e encaminhar problemas complexos.
+- **Atendente Humano:** Responsável por resolver problemas que o ChatBot não consegue resolver.
+- **Usuário Final (Cliente/Aluno):** Interage com o ChatBot para tirar dúvidas ou resolver problemas.
+
+### Tarefas e Sequência:
+
+| **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
+|--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
+| **Interação com o ChatBot**    | Mensagem do usuário final.                   | Resposta automática ou encaminhamento.      | 1. Usuário envia mensagem. <br> 2. ChatBot processa e responde.               |
+| **Encaminhamento para Atendente Humano** | Mensagem não resolvida pelo ChatBot.          | Solução do problema.                        | 1. ChatBot identifica problema. <br> 2. Encaminha para atendente humano.      |
+| **Resolução do Problema**      | Mensagem encaminhada pelo ChatBot.            | Solução fornecida ao usuário.               | 1. Atendente humano resolve o problema. <br> 2. Registra a solução.           |
+
+
+
                                                    
-#### Processo de cadastro:
- 1. Solicitar o cadastro do usuário.
- 2. Escolha do plano para a conta.
- 3. Realização de pagamento do usuário.
- 4. Treinamento e personalização do ChatBot.
- 5. Operação da plataforma.
-
 Detalhes da tarefa:
-| Nome da tarefa | Solicitar o cadastro do usuário|
+| Nome da tarefa | x|
 | ---      | ---       |
-| Backtick | `         |
-| Pipe     | \|        |
+| dados de entrada | `   x      |
+| Dados de saída    | \|   x     |
 
 
 
