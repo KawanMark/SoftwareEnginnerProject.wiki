@@ -10,13 +10,13 @@ Os principais processos de negócio relacionados são:
 3. **Processo de Pagamento**: Este processo gerencia as transações financeiras relacionadas à assinatura dos planos do sistema.
 
 # 3. Modelando os processos de negócio e detalhamento.
-## 1. Processo de Atendimento
+## 3.1. Processo de Atendimento
 ### Atores Envolvidos:
 - **ChatBot:** Responsável por fornecer respostas automáticas e encaminhar problemas complexos.
 - **Atendente Humano:** Responsável por resolver problemas que o ChatBot não consegue resolver.
 - **Usuário Final (Cliente/Aluno):** Interage com o ChatBot para tirar dúvidas ou resolver problemas.
 
-### Tarefas e Sequência:
+### 3.2 Tarefas e Sequência:
 
 | **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
 |--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
