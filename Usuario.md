@@ -1,14 +1,11 @@
-### Tarefas do processo de cadastro
-1. Criar conta
-2. Escolher o plano
-3. Realizar o pagamento
-4. Treinamento e personalização do ChatBot
-5. Operação
+## 3.3 Processo do Usuario
 
+### Tarefas e Sequencia:
+### Atores Envolvidos:
+- **Sistema:** Responsavel por solicitar as informacoes e retornar uma confirmacao para o usuario.
+- **Usuario:** Responsavel por fornecer seus dados pessoais e selecionar as opcoes desejadas.
 
-1.Criar conta
-| Nome da tarefa       | Solicitar o cadastro do usuário |
-|----------------------|---------------------------------|
-| Dados de entrada     | Dados pessoais do usuário       |
-| Detalhamento         | Informações do cliente (email, senha, CPF) |
-| Saída                | Validação da conta              |
+| **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
+|--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
+| **Criar Conta**    | Dados pessoais do usuario                    | Validacao da conta      |   1,Confirmacao da nova conta. 2. Encaminhamento do usuario para selecionar um plano             |
+
