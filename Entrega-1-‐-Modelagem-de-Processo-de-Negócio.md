@@ -24,7 +24,7 @@ Os principais processos de negócio relacionados são:
 | **Encaminhamento para Atendente Humano** | Mensagem não resolvida pelo ChatBot.          | Solução do problema.                        | 1. ChatBot identifica problema. <br> 2. Encaminha para atendente humano.      |
 | **Resolução do Problema**      | Mensagem encaminhada pelo ChatBot.            | Solução fornecida ao usuário.               | 1. Atendente humano / ChatBot resolve o problema. <br> 2. Registra a solução.           |
 
-## 3.1. Processo de Pagamento:
+## 3.2. Processo de Pagamento:
 
 
 
