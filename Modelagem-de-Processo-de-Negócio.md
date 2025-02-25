@@ -74,16 +74,21 @@ Os principais processos de negócio relacionados são:
 | **Realizar Pagamento**         | Dados de pagamento (cartão, PayPal, etc.).    | Confirmação de pagamento.                   | 1. Cliente insere dados de pagamento. <br> 2. Sistema processa o pagamento.   |
 | **Ativar Plano**               | Confirmação de pagamento.                     | Plano ativado no sistema.                   | 1. Sistema valida o pagamento. <br> 2. Ativa o plano para o cliente.          |
 
-## 3.3. Processo de treinamento e personalizacao do ChatBot:
+## 3.3. Processo do Usuário:
 ### Atores Envolvidos:
 - **Cliente (Empresa/Professor):** Ajusta o ChatBot da meneira desejada.
 - **ChatBot:** Retorna ao cliente como ele ira atender a pessoa.
 
+### Tarefas do Processo de Negócio
+
 | **Nome da Tarefa**            | **Dados de Entrada**                          | **Dados de Saída**                          | **Sequência**                                                                 |
 |--------------------------------|-----------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------------|
-| **Criar Conta**    | Dados pessoais do usuario                    | Validacao da conta      |   1.Confirmacao da nova conta. 2. Encaminhamento do usuario para selecionar um plano             |
-| **Treinar e personalizacao do ChatBot** | Instrucoes do cliente para o ChatBot | Retorno do ChatBot com as personalizacoes desejadas pelo cliente | 1. Caso haja duvidas o cliente e direcionado para a central de duvidas |
-| Operação | O que o usuário deseja como resposta | Asrespostas fornecidas pelo usuário| 1. O usuário envia a mensagem<br> 2. O chat personalizado envia a resposta para o usuário|
+| **Criar Conta**                | Dados pessoais do usuário.                    | Validação da conta.                         | 1. Confirmação da nova conta. <br> 2. Encaminhamento do usuário para selecionar um plano. |
+| **Treinar e Personalização do ChatBot** | Instruções do cliente para o ChatBot.         | Retorno do ChatBot com as personalizações desejadas pelo cliente. | 1. Caso haja dúvidas, o cliente é direcionado para a central de dúvidas. |
+| **Operação**                   | O que o usuário deseja como resposta.         | As respostas fornecidas pelo ChatBot.       | 1. O usuário envia a mensagem. <br> 2. O ChatBot personalizado envia a resposta para o usuário. |
+| **Armazenamento de Configurações** | Dados e configurações fornecidos pelo cliente. | Configurações armazenadas no sistema.       | 1. Cliente fornece dados e configurações. <br> 2. Sistema armazena as configurações. |
+| **Integração com Plataformas** | Credenciais de integração (chaves de API, etc.). | ChatBot integrado com as plataformas(WhatsApp, Telegram, Moodle etc.)       | 1. Sistema recebe credenciais. <br> 2. Realiza a integração com as plataformas. |
+
 
 
 
