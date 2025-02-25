@@ -2,12 +2,29 @@
 O tema do projeto é: Desenvolvimento de um Sistema de Automação de Chatbots para Atendimento ao Cliente e Educação. O sistema permitirá que empresas e educadores criem chatbots personalizados para automatizar atendimento ao cliente, suporte técnico, treinamento de alunos e geração de questões práticas.
 
 # 2.Identifique os processos de negócio relacionados com seu projeto.
-Os principais processos de negócio relacionados são:                                                    
+Os principais processos de negócio relacionados são: 
 
-- Criação e configuração de Chatbots na qual irá existir processo de cadastro e configuração de chatbots por empresas e professores e integrações com plataformas.
+#### Processos de negócios:
+1. Processo de Atendimento
+2. Processo de Cliente.
+3. Processo de Administração. 
+4. Processo de Pagamento
+                                                   
+#### Processo de cadastro:
+ 1. Solicitar o cadastro do usuário.
+ 2. Escolha do plano para a conta.
+ 3. Realização de pagamento do usuário.
+ 4. Treinamento e personalização do ChatBot.
+ 5. Operação da plataforma.
 
-- Treinamento e Personalização: Existirá um processo de reinamento do chatbot com base em dados fornecidos pelo usuário como FAQs, materiais didáticos e informações do contratante.
+Detalhes da tarefa:
+| Nome da tarefa | Solicitar o cadastro do usuário|
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
 
-- Operação: Processos de interação do chatbot com usuarios finais como clientes e alunos
+
+
+
 
 
