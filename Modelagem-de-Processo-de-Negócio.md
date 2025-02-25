@@ -1,4 +1,38 @@
-# 0. Introdução
+# 0. Introduçã:
+![Logo da SyndraIA](Syndra.png)
+
+
+# Bem-vindo à SyndraIA
+
+## Transformando a realidade.
+
+Na **SyndraIA**, acreditamos que a tecnologia deve ser adaptada às necessidades específicas de cada pessoa ou organização. Foi a partir de um problema real que identificamos que surgiu a ideia para o nosso projeto: durante uma conversa com um professor anônimo, ele compartilhou que adoraria ter um **chatbot personalizado** para ajudar em suas aulas. Esse chatbot poderia tirar dúvidas dos alunos, reforçar o conteúdo das aulas e até mesmo ser treinado com os slides e materiais que ele utiliza.
+
+Foi assim que percebemos que muitas pessoas e empresas precisam de soluções de **Inteligência Artificial (IA)** que sejam **específicas** e **personalizadas**, e não apenas ferramentas generalizadas como as que existem hoje.
+
+## Nossa Missão
+
+Na SyndraIA, desenvolvemos **chatbots personalizados** que são treinados para atender às necessidades exclusivas de cada cliente. Seja para:
+- **Professores:** Que desejam um assistente virtual para auxiliar nas aulas e tirar dúvidas dos alunos.
+- **Empresas:** Que precisam de um atendimento ao cliente eficiente e personalizado.
+- **Pessoas:** Que querem uma IA para ajudar em tarefas específicas do dia a dia.
+
+Nossos chatbots são criados para aprender com os dados e materiais que você fornece, garantindo uma solução **única** e **eficiente** para o seu contexto.
+
+## Como Funciona?
+
+1. **Personalização:** Você nos fornece os dados e materiais que deseja que o chatbot utilize (slides, FAQs, documentos, etc.).
+2. **Treinamento:** Nossa IA é treinada com base nesses dados, criando um chatbot que entende o seu contexto específico.
+3. **Implementação:** O chatbot é integrado às plataformas que você utiliza (WhatsApp, Telegram, Moodle, etc.).
+4. **Operação:** O chatbot está pronto para ajudar! Ele interage com os usuários, tira dúvidas e aprende continuamente.
+
+## Por que SyndraIA?
+
+- **Soluções Personalizadas:** Não acreditamos em "tamanho único". Cada chatbot é criado sob medida para atender às suas necessidades.
+- **Tecnologia de Ponta:** Utilizamos as mais avançadas técnicas de IA para garantir eficiência e precisão.
+- **Suporte Contínuo:** Estamos sempre aqui para ajudar, seja para ajustes, atualizações ou dúvidas.
+
+
 
 # 1. Tema.
 O tema do projeto é: Desenvolvimento de um Sistema de Automação de Chatbots para Atendimento ao Cliente e Educação. O sistema permitirá que empresas e educadores criem chatbots personalizados para automatizar atendimento ao cliente, suporte técnico, treinamento de alunos e geração de questões práticas.
