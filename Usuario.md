@@ -7,8 +7,8 @@
 
 
 1.Criar conta
-Detalhes da tarefa:
-| Nome da tarefa | Solicitar o cadastro do usuário|
-| ---      | ---       |
-| Dados de entrada | Dados pessoais do usuário         |
-| Pipe     | \|        |
+| Nome da tarefa       | Solicitar o cadastro do usuário |
+|----------------------|---------------------------------|
+| Dados de entrada     | Dados pessoais do usuário       |
+| Detalhamento         | Informações do cliente (email, senha, CPF) |
+| Saída                | Validação da conta              |
