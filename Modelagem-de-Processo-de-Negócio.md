@@ -91,7 +91,7 @@ Os principais processos de negócio relacionados são:
 
 
 
-##Diagrama
+## Diagrama
 ![png](https://github.com/user-attachments/assets/d2dbc22d-b689-434d-a476-b42bd3cc2685)
 
 
