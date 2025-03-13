@@ -1,4 +1,4 @@
-## Modelo de Processo de Software
+## 1 Modelo de Processo de Software
 O modelo de Processo é o processo de desenvolvimento agil, mais precisamente o scrum, mas por quê?
 Para a SyndraIA, que envolve desenvolvimentos recorrentes de chatbos personalizados, faz-se necessario o uso do modelo agil por tais motivos:
 Por que o Modelo Ágil (Scrum)?
@@ -54,7 +54,7 @@ Após o Sprint 1, os professores já podem usar o chatbot no WhatsApp.
 Após o Sprint 2, o chatbot é treinado com slides e documentos.
 
 
-## Listar os Stakeholders e Descrever seu Impacto
+## 2.Listar os Stakeholders e Descrever seu Impacto
 
 
 Exemplo:
