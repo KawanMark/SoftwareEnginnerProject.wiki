@@ -1,69 +1,127 @@
-## 1 Modelo de Processo de Software
-O modelo de Processo é o processo de desenvolvimento agil, mais precisamente o scrum, mas por quê?
-Para a SyndraIA, que envolve desenvolvimentos recorrentes de chatbos personalizados, faz-se necessario o uso do modelo agil por tais motivos:
-Por que o Modelo Ágil (Scrum)?
-ara a SyndraIA, escolhemos o Scrum, um modelo ágil de desenvolvimento de software. Aqui está o porquê:
+# 1. Modelo de Processo de Software
 
-### Flexibilidade:
-Os requisitos podem mudar ao longo do tempo, especialmente com as necessidades específicas de professores, empresas e alunos. O Scrum permite adaptações rápidas.
+O modelo de processo escolhido é o **Scrum**, um framework ágil de desenvolvimento de software. A escolha do Scrum se deve aos seguintes motivos:
 
-### Entregas Frequentes:
-Dividimos o projeto em sprints (ciclos de 2 a 4 semanas), entregando funcionalidades funcionais ao final de cada um. Isso permite feedback constante dos stakeholders.
+## Flexibilidade
+Os requisitos podem mudar ao longo do tempo, especialmente com as necessidades específicas de professores, empresas e alunos. O Scrum permite adaptações rápidas a essas mudanças.
 
-### Colaboração:
-Reuniões regulares (como Sprint Review) garantem que os stakeholders validem as funcionalidades e o produto atenda às expectativas.
+## Entregas Frequentes
+O projeto é dividido em **sprints** (ciclos de 2 a 4 semanas), com entregas de funcionalidades ao final de cada um. Isso permite feedback constante dos stakeholders.
 
-### Priorização:
-As funcionalidades são organizadas em um Product Backlog, começando pelas mais importantes (ex: integração com WhatsApp, treinamento do chatbot).
+## Colaboração
+Reuniões regulares, como o **Sprint Review**, garantem que os stakeholders validem as funcionalidades e o produto atenda às expectativas.
 
-### Transparência:
-Usamos ferramentas como Trello ou Jira para acompanhar o progresso em tempo real.
+## Priorização
+As funcionalidades são organizadas em um **Product Backlog**, começando pelas mais importantes, como integração com WhatsApp e treinamento do chatbot.
 
-## Como Aplicamos o Scrum na SyndraIA:
-### Product Backlog:
-Listamos as funcionalidades, como:
+## Transparência
+Ferramentas como **Trello** ou **Jira** são utilizadas para acompanhar o progresso em tempo real.
 
-Integração com WhatsApp, Telegram e Moodle.
+---
 
-Treinamento do chatbot com slides e documentos.
+# Como Aplicamos o Scrum na SyndraIA
 
-Respostas automáticas e encaminhamento para atendentes humanos.
+## Product Backlog
+Listamos as funcionalidades prioritárias, como:
+- Integração com WhatsApp, Telegram e Moodle.
+- Treinamento do chatbot com slides e documentos.
+- Respostas automáticas e encaminhamento para atendentes humanos.
 
-Sprints:
+## Sprints
+- **Sprint 1:** Integração com WhatsApp e respostas automáticas.
+- **Sprint 2:** Treinamento do chatbot com slides e documentos.
+- **Sprint 3:** Integração com Moodle e Telegram.
 
-Sprint 1: Integração com WhatsApp e respostas automáticas.
+## Reuniões
+- **Daily Scrum:** Alinhamento diário da equipe.
+- **Sprint Planning:** Planejamento do sprint.
+- **Sprint Review:** Apresentação das funcionalidades desenvolvidas.
+- **Retrospectiva:** Avaliação do sprint e identificação de melhorias.
 
-Sprint 2: Treinamento do chatbot com slides e documentos.
+## Entregas Incrementais
+- Após o **Sprint 1**, os professores já podem usar o chatbot no WhatsApp.
+- Após o **Sprint 2**, o chatbot é treinado com slides e documentos.
 
-Sprint 3: Integração com Moodle e Telegram.
+---
 
-Reuniões:
+# 2. Stakeholders e seu Impacto
 
-Daily Scrum: Alinhamento diário da equipe.
+## Professores
+- **Impacto:** O chatbot ajuda a tirar dúvidas dos alunos e reforça o conteúdo das aulas, economizando tempo e melhorando a eficiência.
 
-Sprint Planning: Planejamento do sprint.
+## Alunos
+- **Impacto:** Recebem suporte personalizado e contínuo, melhorando o aprendizado e a experiência educacional.
 
-Sprint Review: Apresentação das funcionalidades.
+## Empresas
+- **Impacto:** Automatizam o atendimento ao cliente, reduzindo custos e aumentando a eficiência operacional.
 
-Retrospectiva: Melhorias para o próximo sprint.
+## Equipe de Desenvolvimento
+- **Impacto:** Responsável por implementar e manter o sistema, garantindo a qualidade e a funcionalidade do produto.
 
-Entregas Incrementais:
+---
 
-Após o Sprint 1, os professores já podem usar o chatbot no WhatsApp.
+# 3. Técnica de Coleta de Requisitos
 
-Após o Sprint 2, o chatbot é treinado com slides e documentos.
+Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 
+## Por que Questionários?
+1. **Abrangência:** Atinge um grande número de stakeholders de forma simultânea.
+2. **Eficiência:** Coleta dados de forma rápida e organizada.
+3. **Anonimato:** Permite feedbacks honestos e sem viés.
+4. **Custo-benefício:** Ferramentas online são gratuitas ou de baixo custo.
 
-## 2.Listar os Stakeholders e Descrever seu Impacto
+## Como Aplicamos
+1. **Definimos os objetivos:** Descobrir necessidades de professores, alunos e empresas.
+2. **Criamos perguntas objetivas:**
+   - Para professores: "Quais funcionalidades você considera essenciais em um chatbot para educação?"
+   - Para alunos: "Como você gostaria de interagir com o chatbot?"
+   - Para empresas: "Quais são os principais desafios no atendimento ao cliente?"
+3. **Usamos ferramentas online:** Google Forms para criar e distribuir os questionários.
+4. **Analisamos as respostas:** Identificamos padrões e insights para definir os requisitos do sistema.
 
+---
 
-Exemplo:
+# 4. Requisitos Funcionais
 
-Professores: Serão impactados positivamente, pois o chatbot ajudará a tirar dúvidas dos alunos e a reforçar o conteúdo das aulas.
+- O chatbot deve responder perguntas dos alunos com base nos materiais fornecidos pelo professor.
+- O sistema deve permitir que o professor carregue slides e documentos para treinar o chatbot.
+- O chatbot deve integrar-se com plataformas como WhatsApp, Telegram e Moodle.
+- O chatbot deve encaminhar questões complexas para atendentes humanos.
 
-Alunos: Terão acesso a um suporte personalizado e contínuo, melhorando o aprendizado.
+---
 
-Empresas: Poderão automatizar o atendimento ao cliente, reduzindo custos e aumentando a eficiência.
+# 5. Requisitos Não Funcionais
 
-Equipe de Desenvolvimento: Será responsável por implementar e manter o sistema, impactando diretamente a qualidade do produto.
+## 1. Performance
+- **Tempo de Resposta:** Menos de 2 segundos.
+- **Escalabilidade:** Suportar inicialmente até 1.000 usuários simultâneos.
+- **Linguagem de Programação:** Python com frameworks como FastAPI ou Flask.
 
+## 2. Segurança
+- **Criptografia:** Dados criptografados em trânsito (HTTPS) e em repouso (AES-256).
+- **Autenticação:** 2FA (Autenticação de Dois Fatores) para acesso administrativo.
+- **Banco de Dados:** PostgreSQL com backups regulares.
+- **Proteção contra Ataques:** Defesa contra SQL Injection e XSS.
+
+## 3. Disponibilidade
+- **Uptime:** 99,9% de disponibilidade.
+- **Infraestrutura:** AWS ou Google Cloud com balanceamento de carga.
+- **Monitoramento:** Alertas em caso de falhas.
+
+## 4. Usabilidade
+- **Interface Intuitiva:** Respostas claras e opções de menu organizadas.
+- **Acessibilidade:** Segue diretrizes WCAG (Web Content Accessibility Guidelines).
+- **Documentação:** Clara e detalhada para usuários finais.
+
+## 5. Interoperabilidade
+- **Integração com Plataformas:** WhatsApp, Telegram e Moodle.
+- **Padrões de Comunicação:** RESTful APIs ou WebSockets.
+- **Formato de Dados:** JSON para troca de dados.
+
+---
+
+# 6. Regras de Negócio
+
+- O chatbot só pode ser treinado com materiais fornecidos pelo professor.
+- O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
+- O pagamento do plano deve ser confirmado antes da ativação do chatbot.
