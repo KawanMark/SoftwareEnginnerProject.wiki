@@ -19,31 +19,6 @@ Ferramentas como **Trello** ou **Jira** são utilizadas para acompanhar o progre
 
 ---
 
-# Como Aplicamos o Scrum na SyndraIA
-
-## Product Backlog
-Listamos as funcionalidades prioritárias, como:
-- Integração com WhatsApp, Telegram e Moodle.
-- Treinamento do chatbot com slides e documentos.
-- Respostas automáticas e encaminhamento para atendentes humanos.
-
-## Sprints
-- **Sprint 1:** Integração com WhatsApp e respostas automáticas.
-- **Sprint 2:** Treinamento do chatbot com slides e documentos.
-- **Sprint 3:** Integração com Moodle e Telegram.
-
-## Reuniões
-- **Daily Scrum:** Alinhamento diário da equipe.
-- **Sprint Planning:** Planejamento do sprint.
-- **Sprint Review:** Apresentação das funcionalidades desenvolvidas.
-- **Retrospectiva:** Avaliação do sprint e identificação de melhorias.
-
-## Entregas Incrementais
-- Após o **Sprint 1**, os professores já podem usar o chatbot no WhatsApp.
-- Após o **Sprint 2**, o chatbot é treinado com slides e documentos.
-
----
-
 # 2. Stakeholders e seu Impacto
 
 ## Professores
@@ -81,47 +56,88 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 
 ---
 
-# 4. Requisitos Funcionais
+# 4. Requisitos Funcionais (RF)
 
-- O chatbot deve responder perguntas dos alunos com base nos materiais fornecidos pelo professor.
-- O sistema deve permitir que o professor carregue slides e documentos para treinar o chatbot.
-- O chatbot deve integrar-se com plataformas como WhatsApp, Telegram e Moodle.
-- O chatbot deve encaminhar questões complexas para atendentes humanos.
+## RF01 – Carregar Materiais para Treinamento
+- **Who:** Professor.
+- **What:** Carregar slides e documentos.
+- **Why:** Para treinar o chatbot com materiais específicos.
+- **Relacionado a:** RN01, RN07.
 
----
+## RF02 – Respostas Automáticas
+- **Who:** Aluno.
+- **What:** Receber respostas automáticas.
+- **Why:** Para tirar dúvidas de forma rápida e eficiente.
+- **Relacionado a:** RN02.
 
-# 5. Requisitos Não Funcionais
+## RF03 – Encaminhamento para Atendente Humano
+- **Who:** Aluno.
+- **What:** Encaminhar dúvidas complexas.
+- **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
+- **Relacionado a:** RN02.
 
-## 1. Performance
-- **Tempo de Resposta:** Menos de 2 segundos.
-- **Escalabilidade:** Suportar inicialmente até 1.000 usuários simultâneos.
-- **Linguagem de Programação:** Python com frameworks como FastAPI ou Flask.
-
-## 2. Segurança
-- **Criptografia:** Dados criptografados em trânsito (HTTPS) e em repouso (AES-256).
-- **Autenticação:** 2FA (Autenticação de Dois Fatores) para acesso administrativo.
-- **Banco de Dados:** PostgreSQL com backups regulares.
-- **Proteção contra Ataques:** Defesa contra SQL Injection e XSS.
-
-## 3. Disponibilidade
-- **Uptime:** 99,9% de disponibilidade.
-- **Infraestrutura:** AWS ou Google Cloud com balanceamento de carga.
-- **Monitoramento:** Alertas em caso de falhas.
-
-## 4. Usabilidade
-- **Interface Intuitiva:** Respostas claras e opções de menu organizadas.
-- **Acessibilidade:** Segue diretrizes WCAG (Web Content Accessibility Guidelines).
-- **Documentação:** Clara e detalhada para usuários finais.
-
-## 5. Interoperabilidade
-- **Integração com Plataformas:** WhatsApp, Telegram e Moodle.
-- **Padrões de Comunicação:** RESTful APIs ou WebSockets.
-- **Formato de Dados:** JSON para troca de dados.
+## RF04 – Integração com Plataformas
+- **Who:** Professor/Empresa.
+- **What:** Integrar o chatbot com WhatsApp, Telegram e Moodle.
+- **Why:** Para oferecer suporte onde os usuários já estão.
+- **Relacionado a:** RN03, RN06, RN07.
 
 ---
 
-# 6. Regras de Negócio
+# 5. Requisitos Não Funcionais (RNF)
 
-- O chatbot só pode ser treinado com materiais fornecidos pelo professor.
-- O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
-- O pagamento do plano deve ser confirmado antes da ativação do chatbot.
+## RNF01 – Tempo de Resposta
+- **Who:** Aluno.
+- **What:** Resposta rápida do chatbot.
+- **Why:** Para garantir uma experiência de usuário fluida.
+- **Relacionado a:** RN02.
+
+## RNF02 – Criptografia de Dados
+- **Who:** Todos os usuários.
+- **What:** Proteção de dados.
+- **Why:** Para garantir a segurança e privacidade das informações.
+- **Relacionado a:** RN04.
+
+## RNF03 – Alta Disponibilidade
+- **Who:** Todos os usuários.
+- **What:** Sistema sempre disponível.
+- **Why:** Para garantir que o chatbot esteja sempre acessível.
+- **Relacionado a:** RN03, RN06.
+
+## RNF04 – Interface Intuitiva
+- **Who:** Todos os usuários.
+- **What:** Interface amigável.
+- **Why:** Para garantir uma boa experiência de usuário.
+- **Relacionado a:** RN05.
+
+---
+
+# 6. Regras de Negócio (RN)
+
+## RN01
+- **Descrição:** O chatbot só pode ser treinado com materiais fornecidos pelo professor.
+- **Relacionado a:** RF01, RNF02.
+
+## RN02
+- **Descrição:** O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
+- **Relacionado a:** RF02, RF03, RNF01.
+
+## RN03
+- **Descrição:** O pagamento do plano deve ser confirmado antes da ativação do chatbot.
+- **Relacionado a:** RF04, RNF03.
+
+## RN04
+- **Descrição:** O sistema deve garantir a privacidade e segurança dos dados dos usuários.
+- **Relacionado a:** RNF02.
+
+## RN05
+- **Descrição:** O sistema deve ser acessível e fácil de usar para todos os usuários.
+- **Relacionado a:** RNF04.
+
+## RN06
+- **Descrição:** O chatbot deve estar disponível nas plataformas mais utilizadas pelos usuários.
+- **Relacionado a:** RF04, RNF03.
+
+## RN07
+- **Descrição:** O sistema deve permitir a personalização do chatbot de acordo com as necessidades do cliente.
+- **Relacionado a:** RF01, RF04.
