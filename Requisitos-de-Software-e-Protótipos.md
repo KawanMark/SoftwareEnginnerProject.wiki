@@ -55,89 +55,142 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 4. **Analisamos as respostas:** Identificamos padrões e insights para definir os requisitos do sistema.
 
 ---
-
 # 4. Requisitos Funcionais (RF)
 
-## RF01 – Carregar Materiais para Treinamento
-- **Who:** Professor.
+## RF01 – O usuário deverá carregar materiais para o treinamento do seu chatbot personalizado.
+- **Who:** Usuário.
 - **What:** Carregar slides e documentos.
 - **Why:** Para treinar o chatbot com materiais específicos.
 - **Relacionado a:** RN01, RN07.
+### História de Usuário:
+"Como usuário, eu quero carregar slides e documentos para treinar o chatbot, porque isso permite que ele responda às dúvidas dos clientes."
+### Critérios de Aceitação:
+- O sistema deve aceitar arquivos nos formatos PDF, PPT e DOCX.
+- O tamanho máximo do arquivo deve ser 50MB.
+- O sistema deve exibir uma mensagem de confirmação após o upload.
+- O professor deve poder visualizar os arquivos carregados.
 
-## RF02 – Respostas Automáticas
-- **Who:** Aluno.
+### Gherkin:
+ Cenário: Carregar materiais para treinamento
+  Dado que o professor está logado no sistema
+  E possui permissão para carregar materiais
+  Quando ele selecionar o arquivo e clicar em "Enviar"
+  E o sistema verificar o formato e o tamanho do arquivo
+  Então o arquivo deve ser carregado com sucesso
+  E o sistema deve exibir uma mensagem de confirmação.
+
+
+
+## RF02 – O chatbot deverá fornecer respostas automáticas com base nos materiais carregados pelo usuário.
+- **Who:** Usuário.
 - **What:** Receber respostas automáticas.
 - **Why:** Para tirar dúvidas de forma rápida e eficiente.
 - **Relacionado a:** RN02.
 
-## RF03 – Encaminhamento para Atendente Humano
-- **Who:** Aluno.
+## RF03 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
+- **Who:** Usuário.
 - **What:** Encaminhar dúvidas complexas.
 - **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
 - **Relacionado a:** RN02.
 
-## RF04 – Integração com Plataformas
+## RF04 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
 - **Who:** Professor/Empresa.
 - **What:** Integrar o chatbot com WhatsApp, Telegram e Moodle.
 - **Why:** Para oferecer suporte onde os usuários já estão.
 - **Relacionado a:** RN03, RN06, RN07.
 
+## RF05 – O usuário deverá criar uma conta para acessar o sistema.
+- **Who:** Todos os usuários.
+- **What:** Criar uma conta com e-mail e senha.
+- **Why:** Para garantir acesso seguro e personalizado ao sistema.
+- **Relacionado a:** RN03, RN08.
+
+## RF06 – O usuário deverá escolher um plano para personalizar o chatbot.
+- **Who:** Professor/Empresa.
+- **What:** Selecionar um plano (ex: Básico, Premium) com diferentes funcionalidades.
+- **Why:** Para oferecer opções de personalização de acordo com as necessidades do cliente.
+- **Relacionado a:** RN03, RN07, RN09.
+
+## RF07 – O usuário deverá receber uma confirmação após a análise de conteúdo.
+- **Who:** Usuário.
+- **What:** Receber uma notificação de que o conteúdo foi aprovado ou reprovado.
+- **Why:** Para garantir transparência no processo de ativação do chatbot.
+- **Relacionado a:** RN04, RN10.
+
 ---
 
 # 5. Requisitos Não Funcionais (RNF)
 
-## RNF01 – Tempo de Resposta
-- **Who:** Aluno.
-- **What:** Resposta rápida do chatbot.
-- **Why:** Para garantir uma experiência de usuário fluida.
-- **Relacionado a:** RN02.
+## RNF01 – O sistema deve validar o número de cartão de crédito em todas as operações de criação de usuário.
+- **Who:** Sistema.
+- **What:** Validar o número de cartão de crédito.
+- **Why:** Para garantir que o pagamento seja processado corretamente.
+- **Relacionado a:** RN03.
 
-## RNF02 – Criptografia de Dados
-- **Who:** Todos os usuários.
-- **What:** Proteção de dados.
+## RNF02 – O sistema deve permitir apenas um e-mail para cada conta cadastrada.
+- **Who:** Sistema.
+- **What:** Verificar a unicidade do e-mail.
+- **Why:** Para evitar duplicação de contas.
+- **Relacionado a:** RN08.
+
+## RNF03 – O sistema deve criptografar os dados dos usuários em trânsito e em repouso.
+- **Who:** Sistema.
+- **What:** Proteger os dados dos usuários.
 - **Why:** Para garantir a segurança e privacidade das informações.
 - **Relacionado a:** RN04.
 
-## RNF03 – Alta Disponibilidade
-- **Who:** Todos os usuários.
-- **What:** Sistema sempre disponível.
+## RNF04 – O sistema deve estar disponível 99,9% do tempo.
+- **Who:** Sistema.
+- **What:** Garantir alta disponibilidade.
 - **Why:** Para garantir que o chatbot esteja sempre acessível.
 - **Relacionado a:** RN03, RN06.
 
-## RNF04 – Interface Intuitiva
-- **Who:** Todos os usuários.
-- **What:** Interface amigável.
-- **Why:** Para garantir uma boa experiência de usuário.
-- **Relacionado a:** RN05.
+## RNF05 – O sistema deve analisar o conteúdo carregado pelo usuário antes de ativar o chatbot.
+- **Who:** Sistema.
+- **What:** Analisar o conteúdo para conformidade.
+- **Why:** Para garantir que o conteúdo esteja em conformidade com as políticas do sistema.
+- **Relacionado a:** RN04, RN10.
 
 ---
 
 # 6. Regras de Negócio (RN)
 
-## RN01
-- **Descrição:** O chatbot só pode ser treinado com materiais fornecidos pelo professor.
-- **Relacionado a:** RF01, RNF02.
+## RN01 – O chatbot só pode ser treinado com materiais fornecidos pelo professor.
+- **Descrição:** O treinamento do chatbot é limitado aos materiais carregados pelo professor.
+- **Relacionado a:** RF01, RNF03.
 
-## RN02
-- **Descrição:** O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
+## RN02 – O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
+- **Descrição:** O chatbot deve tentar resolver a dúvida antes de encaminhar para um humano.
 - **Relacionado a:** RF02, RF03, RNF01.
 
-## RN03
-- **Descrição:** O pagamento do plano deve ser confirmado antes da ativação do chatbot.
-- **Relacionado a:** RF04, RNF03.
+## RN03 – O pagamento do plano deve ser confirmado antes da ativação do chatbot.
+- **Descrição:** O chatbot só é ativado após a confirmação do pagamento.
+- **Relacionado a:** RF04, RF05, RF06, RNF01, RNF04.
 
-## RN04
-- **Descrição:** O sistema deve garantir a privacidade e segurança dos dados dos usuários.
-- **Relacionado a:** RNF02.
+## RN04 – O sistema deve garantir a privacidade e segurança dos dados dos usuários.
+- **Descrição:** Todos os dados devem ser protegidos.
+- **Relacionado a:** RNF03, RNF05.
 
-## RN05
-- **Descrição:** O sistema deve ser acessível e fácil de usar para todos os usuários.
+## RN05 – O sistema deve ser acessível e fácil de usar para todos os usuários.
+- **Descrição:** A interface deve ser intuitiva.
 - **Relacionado a:** RNF04.
 
-## RN06
-- **Descrição:** O chatbot deve estar disponível nas plataformas mais utilizadas pelos usuários.
-- **Relacionado a:** RF04, RNF03.
+## RN06 – O chatbot deve estar disponível nas plataformas mais utilizadas pelos usuários.
+- **Descrição:** O suporte deve ser oferecido nas plataformas preferenciais dos usuários.
+- **Relacionado a:** RF04, RNF04.
 
-## RN07
-- **Descrição:** O sistema deve permitir a personalização do chatbot de acordo com as necessidades do cliente.
-- **Relacionado a:** RF01, RF04.
+## RN07 – O sistema deve permitir a personalização do chatbot de acordo com as necessidades do cliente.
+- **Descrição:** O chatbot deve ser personalizável.
+- **Relacionado a:** RF01, RF04, RF06.
+
+## RN08 – O usuário deve criar uma conta para acessar o sistema.
+- **Descrição:** A criação de conta é obrigatória.
+- **Relacionado a:** RF05, RNF02.
+
+## RN09 – O usuário deve escolher um plano para personalizar o chatbot.
+- **Descrição:** A escolha do plano é obrigatória.
+- **Relacionado a:** RF06.
+
+## RN10 – Todo conteúdo carregado para treinamento do chatbot será analisado antes da ativação.
+- **Descrição:** O conteúdo será revisado para conformidade.
+- **Relacionado a:** RF07, RNF05.
