@@ -92,7 +92,7 @@ Os principais processos de negócio relacionados são:
 
 
 ## Diagrama
-![png](https://github.com/user-attachments/assets/d2dbc22d-b689-434d-a476-b42bd3cc2685)
+![atividadeEngSoftwareFINAL drawio](https://github.com/user-attachments/assets/f15ddb72-d6e8-441a-8df2-598203c8f15e)
 
 
 
