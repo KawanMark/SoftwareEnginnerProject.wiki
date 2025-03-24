@@ -2,20 +2,24 @@
 
 O modelo de processo escolhido é o **Scrum**, um framework ágil de desenvolvimento de software. A escolha do Scrum se deve aos seguintes motivos:
 
-## Flexibilidade
-Os requisitos podem mudar ao longo do tempo, especialmente com as necessidades específicas de professores, empresas e alunos. O Scrum permite adaptações rápidas a essas mudanças.
+## === Flexibilidade ===
+* Adaptação rápida a mudanças de requisitos
 
-## Entregas Frequentes
-O projeto é dividido em **sprints** (ciclos de 2 a 4 semanas), com entregas de funcionalidades ao final de cada um. Isso permite feedback constante dos stakeholders.
+## === Entregas Frequentes ===
+* Sprints de 2-4 semanas
+* Feedback constante
 
-## Colaboração
-Reuniões regulares, como o **Sprint Review**, garantem que os stakeholders validem as funcionalidades e o produto atenda às expectativas.
+## === Colaboração ===
+* Sprint Reviews regulares
+* Validação contínua
 
-## Priorização
-As funcionalidades são organizadas em um **Product Backlog**, começando pelas mais importantes, como integração com WhatsApp e treinamento do chatbot.
+## === Priorização ===
+* Product Backlog organizado
+* Começando pelas funcionalidades mais importantes
 
-## Transparência
-Ferramentas como **Trello** ou **Jira** são utilizadas para acompanhar o progresso em tempo real.
+## === Transparência ===
+* Uso de Trello/Jira
+* Acompanhamento em tempo real
 
 ---
 
@@ -71,12 +75,18 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - O professor deve poder visualizar os arquivos carregados.
 
 ### Gherkin:
- Cenário: Carregar materiais para treinamento
+ Cenário: Carregar materiais para treinamento 
+
   Dado que o professor está logado no sistema
+
   E possui permissão para carregar materiais
+
   Quando ele selecionar o arquivo e clicar em "Enviar"
+
   E o sistema verificar o formato e o tamanho do arquivo
+
   Então o arquivo deve ser carregado com sucesso
+
   E o sistema deve exibir uma mensagem de confirmação.
 
 
@@ -87,11 +97,62 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para tirar dúvidas de forma rápida e eficiente.
 - **Relacionado a:** RN02.
 
+### História de Usuário:
+"Como aluno, eu quero receber respostas automáticas do chatbot, porque isso me ajuda a tirar dúvidas de forma rápida e eficiente."
+
+### Critérios de Aceitação
+- O chatbot deve responder em menos de 2 segundos.
+
+- As respostas devem ser baseadas nos materiais carregados pelo professor.
+ 
+- O chatbot deve identificar palavras-chave nas perguntas dos alunos.
+
+- O aluno deve poder visualizar a resposta imediatamente.
+
+
+### gherkin
+Cenário: Receber resposta automática
+
+  Dado que o aluno está logado no sistema
+
+  E o chatbot está treinado com materiais
+
+  Quando o aluno fizer uma pergunta
+
+  Então o chatbot deve responder em menos de 2 segundos
+
+  E a resposta deve ser baseada nos materiais carregados.
+
 ## RF03 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
 - **Who:** Usuário.
 - **What:** Encaminhar dúvidas complexas.
 - **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
 - **Relacionado a:** RN02.
+
+### História de Usuário:
+"Como aluno, eu quero que o chatbot encaminhe dúvidas complexas para um atendente humano, porque isso garante que questões difíceis sejam resolvidas de forma adequada."
+
+### Critérios de Aceitação
+- O chatbot deve identificar quando uma dúvida é complexa.
+
+- O sistema deve notificar o atendente humano sobre a dúvida.
+
+- O aluno deve receber uma confirmação de que a dúvida foi encaminhada.
+
+- O atendente humano deve poder responder à dúvida em até 24 horas.
+
+### gherkin
+Cenário: Encaminhar dúvida complexa
+
+  Dado que o aluno está logado no sistema
+
+  E o chatbot não consegue responder à dúvida
+
+  Quando o chatbot identificar a dúvida como complexa
+
+  Então ele deve encaminhar a dúvida para um atendente humano
+
+  E o aluno deve receber uma confirmação de encaminhamento.
 
 ## RF04 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
 - **Who:** Professor/Empresa.
@@ -99,11 +160,64 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para oferecer suporte onde os usuários já estão.
 - **Relacionado a:** RN03, RN06, RN07.
 
+### História de Usuário:
+"Como professor, eu quero integrar o chatbot com WhatsApp, Telegram e Moodle, porque isso permite oferecer suporte onde os alunos já estão."
+
+### Critérios de Aceitação
+- O sistema deve permitir a integração com WhatsApp, Telegram e Moodle.
+
+- O chatbot deve funcionar corretamente em todas as plataformas integradas.
+
+- O professor deve poder configurar as integrações de forma simples.
+
+- O sistema deve exibir uma mensagem de confirmação após a integração.
+
+### gherkin
+Cenário: Integrar chatbot com WhatsApp
+
+  Dado que o professor está logado no sistema
+
+  E possui permissão para configurar integrações
+
+  Quando ele selecionar a opção "Integrar com WhatsApp"
+
+  E inserir as credenciais necessárias
+
+  Então o chatbot deve ser integrado com sucesso
+
+  E o sistema deve exibir uma mensagem de confirmação.
+
 ## RF05 – O usuário deverá criar uma conta para acessar o sistema.
 - **Who:** Todos os usuários.
 - **What:** Criar uma conta com e-mail e senha.
 - **Why:** Para garantir acesso seguro e personalizado ao sistema.
 - **Relacionado a:** RN03, RN08.
+
+### História de Usuário:
+"Como usuário, eu quero criar uma conta com e-mail e senha, porque isso me permite acessar o sistema de forma segura e personalizada."
+
+### Critérios de Aceitação
+- O sistema deve validar o formato do e-mail.
+
+- A senha deve ter no mínimo 8 caracteres.
+
+- O sistema deve confirmar o cadastro com uma mensagem de sucesso.
+
+- O usuário deve receber um e-mail de confirmação após o cadastro.
+
+### gherkin
+Cenário: Criar conta
+
+  Dado que o usuário está na página de cadastro
+
+  Quando ele inserir um e-mail válido e uma senha com no mínimo 8 caracteres
+
+  E clicar em "Cadastrar"
+
+  Então o sistema deve criar a conta com sucesso
+
+  E exibir uma mensagem de confirmação.
+
 
 ## RF06 – O usuário deverá escolher um plano para personalizar o chatbot.
 - **Who:** Professor/Empresa.
@@ -111,11 +225,63 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para oferecer opções de personalização de acordo com as necessidades do cliente.
 - **Relacionado a:** RN03, RN07, RN09.
 
+### História de Usuário:
+"Como professor, eu quero escolher um plano (Básico ou Premium) para personalizar o chatbot, porque isso me permite ter funcionalidades adequadas às minhas necessidades."
+
+### Critérios de Aceitação
+- O sistema deve exibir os planos disponíveis (Básico e Premium).
+
+- O usuário deve poder selecionar um plano antes de ativar o chatbot.
+
+- O sistema deve confirmar a escolha do plano com uma mensagem.
+
+- O chatbot deve ser ativado após a confirmação do pagamento.
+
+### Cenário de Uso (Gherkin)
+Cenário: Escolher plano Premium
+
+  Dado que o professor está logado no sistema
+
+  E deseja personalizar o chatbot
+
+  Quando ele selecionar o plano Premium
+
+  E confirmar o pagamento
+
+  Então o chatbot deve ser ativado com as funcionalidades do plano Premium
+
+  E o sistema deve exibir uma mensagem de confirmação.
+
 ## RF07 – O usuário deverá receber uma confirmação após a análise de conteúdo.
 - **Who:** Usuário.
 - **What:** Receber uma notificação de que o conteúdo foi aprovado ou reprovado.
 - **Why:** Para garantir transparência no processo de ativação do chatbot.
 - **Relacionado a:** RN04, RN10.
+
+### História de Usuário:
+"Como administrador, eu quero analisar o conteúdo carregado pelo usuário antes de ativar o chatbot, porque isso garante que o conteúdo esteja em conformidade com as políticas do sistema."
+
+### Critérios de Aceitação
+- O sistema deve analisar o conteúdo carregado pelo usuário.
+
+- O administrador deve receber uma notificação para revisar o conteúdo.
+
+- O sistema deve exibir uma mensagem de aprovação ou reprovação do conteúdo.
+
+- O chatbot só deve ser ativado após a aprovação do conteúdo.
+
+### gherkin
+Cenário: Analisar conteúdo carregado
+
+  Dado que o usuário carregou materiais para treinamento
+
+  Quando o sistema analisar o conteúdo
+
+  E o administrador aprovar o conteúdo
+
+  Então o chatbot deve ser ativado
+
+  E o usuário deve receber uma notificação de aprovação.
 
 ---
 
@@ -127,11 +293,49 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para garantir que o pagamento seja processado corretamente.
 - **Relacionado a:** RN03.
 
+### Critérios de Aceitação:
+
+- Validar formato do número (16-19 dígitos)
+
+- Rejeitar números inválidos imediatamente
+
+- Aceitar apenas cartões válidos de bandeiras reconhecidas
+
+### Gherkin:
+Cenário: Rejeitar cartão inválido
+
+  Dado que o usuário está no processo de pagamento
+
+  Quando ele inserir um número de cartão inválido
+
+  Então o sistema deve rejeitar o cartão
+
+  E solicitar um novo número
+
 ## RNF02 – O sistema deve permitir apenas um e-mail para cada conta cadastrada.
 - **Who:** Sistema.
 - **What:** Verificar a unicidade do e-mail.
 - **Why:** Para evitar duplicação de contas.
 - **Relacionado a:** RN08.
+
+### Critérios de Aceitação:
+
+- Verificar se e-mail já está cadastrado
+
+- Bloquear cadastro com e-mail duplicado
+
+- Oferecer recuperação de conta quando e-mail existir
+
+### Gherkin:
+Cenário: Tentativa de cadastro com e-mail existente
+
+  Dado que o e-mail "user@example.com" já está cadastrado
+
+  Quando um novo usuário tentar cadastrar com o mesmo e-mail
+
+  Então o sistema deve exibir mensagem "E-mail já cadastrado"
+
+  E oferecer opção de recuperação de senha
 
 ## RNF03 – O sistema deve criptografar os dados dos usuários em trânsito e em repouso.
 - **Who:** Sistema.
@@ -139,11 +343,45 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para garantir a segurança e privacidade das informações.
 - **Relacionado a:** RN04.
 
+### Critérios de Aceitação:
+
+- Criptografar dados sensíveis no banco (AES-256)
+
+- Nunca armazenar senhas em texto claro (usar bcrypt)
+
+- Certificado SSL válido e atualizado
+
+### Gherkin:
+Cenário: Verificar segurança dos dados
+
+  Dado que o usuário está cadastrando uma senha
+
+  Quando o sistema armazenar a senha
+
+  Então ela deve estar criptografada no banco de dados
+
+  E não deve ser legível em nenhum momento
+
 ## RNF04 – O sistema deve estar disponível 99,9% do tempo.
 - **Who:** Sistema.
 - **What:** Garantir alta disponibilidade.
 - **Why:** Para garantir que o chatbot esteja sempre acessível.
 - **Relacionado a:** RN03, RN06.
+
+### Critérios de Aceitação:
+- Tempo de inatividade máximo de 43 minutos/mês
+
+- Plano de contingência para falhas
+
+### Gherkin:
+
+Cenário: Verificar disponibilidade do sistema
+
+  Quando ocorrer uma requisição ao servidor
+
+  Então a resposta deve ser recebida em menos de 2 segundos
+
+  E com código de status 200
 
 ## RNF05 – O sistema deve analisar o conteúdo carregado pelo usuário antes de ativar o chatbot.
 - **Who:** Sistema.
@@ -151,41 +389,218 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 - **Why:** Para garantir que o conteúdo esteja em conformidade com as políticas do sistema.
 - **Relacionado a:** RN04, RN10.
 
+### Critérios de Aceitação:
+- Verificar conteúdo contra lista de termos proibidos
+
+- Identificar material potencialmente ofensivo
+
+- Permitir revisão manual quando necessário
+
+- Notificar usuário sobre resultado em até 24h
+
+### Gherkin:
+
+Cenário: Análise automática de conteúdo
+
+  Dado que o usuário carregou um material
+
+  Quando o sistema analisar o conteúdo
+
+  E não encontrar violações
+
+  Então o conteúdo deve ser aprovado automaticamente
+
+  E o usuário notificado
+
 ---
 
 # 6. Regras de Negócio (RN)
 
-## RN01 – O chatbot só pode ser treinado com materiais fornecidos pelo professor.
-- **Descrição:** O treinamento do chatbot é limitado aos materiais carregados pelo professor.
+## RN01 – O chatbot só pode ser treinado com materiais fornecidos pelo usuário.
+- **Descrição:** O treinamento do chatbot é limitado aos materiais carregados pelo usuário.
 - **Relacionado a:** RF01, RNF03.
+
+### Critérios de Aceitação:
+- Validar autoria dos materiais carregados
+
+- Permitir apenas formatos pré-aprovados (PDF, PPT, DOCX)
+
+- Limitar tamanho dos arquivos (50MB)
+
+- Registrar log de todos os materiais utilizados
+
+### Gherkin:
+Cenário: Tentativa de usar material não autorizado
+
+  Dado que o professor tentou carregar um link externo
+
+  Quando o sistema verificar o conteúdo
+
+  Então deve rejeitar o material
+
+  E solicitar upload de arquivo próprio
+
+
 
 ## RN02 – O atendimento humano só deve ser acionado se o chatbot não resolver a dúvida.
 - **Descrição:** O chatbot deve tentar resolver a dúvida antes de encaminhar para um humano.
 - **Relacionado a:** RF02, RF03, RNF01.
 
+### Critérios de Aceitação:
+- Definir limiar de confiança para respostas (80%)
+
+- Registrar motivo do encaminhamento
+
+- Garantir resposta humana em até 24h
+
+- Notificar usuário sobre o encaminhamento
+
+### Gherkin:
+
+Cenário: Encaminhamento para atendente humano
+
+  Dado que o chatbot não reconhece a pergunta
+
+  Quando a confiança na resposta for abaixo de 80%
+
+  Então a dúvida deve ser encaminhada
+
+  E o usuário notificado sobre o prazo
+
 ## RN03 – O pagamento do plano deve ser confirmado antes da ativação do chatbot.
 - **Descrição:** O chatbot só é ativado após a confirmação do pagamento.
 - **Relacionado a:** RF04, RF05, RF06, RNF01, RNF04.
+
+### Critérios de Aceitação:
+- Integração com gateway de pagamento confiável
+
+- Validar confirmação antes de ativar
+
+- Permitir apenas períodos pagos
+
+- Cancelar automaticamente em caso de não pagamento
+
+### Gherkin:
+Cenário: Ativação pós-pagamento
+
+  Dado que o usuário selecionou um plano
+
+  Quando o pagamento for confirmado
+
+  Então o chatbot deve ser ativado
+
+  E enviar e-mail de confirmação
 
 ## RN04 – O sistema deve garantir a privacidade e segurança dos dados dos usuários.
 - **Descrição:** Todos os dados devem ser protegidos.
 - **Relacionado a:** RNF03, RNF05.
 
+### Critérios de Aceitação:
+- Cumprir LGPD para tratamento de dados
+
+- Controle de acesso baseado em roles
+
+- Registrar todos os acessos a dados sensíveis
+
+- Permitir exclusão de dados quando solicitado
+
+### Gherkin:
+Cenário: Solicitação de exclusão de dados
+
+  Dado que o usuário solicitou exclusão
+
+  Quando o processamento for concluído
+
+  Então todos os dados pessoais devem ser removidos
+
+  E confirmar por e-mail a exclusão
+
 ## RN05 – O sistema deve ser acessível e fácil de usar para todos os usuários.
 - **Descrição:** A interface deve ser intuitiva.
 - **Relacionado a:** RNF04.
+
+### Critérios de Aceitação:
+
+- Taxa de sucesso >90% em testes de usabilidade
+
+- Feedback positivo em 85% das pesquisas
+
+### Gherkin:
+Cenário: Navegação por usuário com deficiência visual
+
+  Dado que um usuário utiliza leitor de tela
+
+  Quando acessar a interface
+
+  Então todos os elementos devem ser anunciados corretamente
+
+  E a navegação por teclado deve funcionar
 
 ## RN06 – O chatbot deve estar disponível nas plataformas mais utilizadas pelos usuários.
 - **Descrição:** O suporte deve ser oferecido nas plataformas preferenciais dos usuários.
 - **Relacionado a:** RF04, RNF04.
 
+### História de Usuário:
+"Como professor, eu quero escolher um plano (Básico ou Premium) para personalizar o chatbot, porque isso me permite ter funcionalidades adequadas às minhas necessidades."
+
+### Critérios de Aceitação
+- O sistema deve exibir os planos disponíveis (Básico e Premium).
+
+- O usuário deve poder selecionar um plano antes de ativar o chatbot.
+
+- O sistema deve confirmar a escolha do plano com uma mensagem.
+
+- O chatbot deve ser ativado após a confirmação do pagamento.
+
+### gherkin
+
+Cenário: Escolher plano Premium
+  Dado que o professor está logado no sistema
+
+  E deseja personalizar o chatbot
+
+  Quando ele selecionar o plano Premium
+
+  E confirmar o pagamento
+
+  Então o chatbot deve ser ativado com as funcionalidades do plano Premium
+
+  E o sistema deve exibir uma mensagem de confirmação.
+
+
+
 ## RN07 – O sistema deve permitir a personalização do chatbot de acordo com as necessidades do cliente.
 - **Descrição:** O chatbot deve ser personalizável.
 - **Relacionado a:** RF01, RF04, RF06.
 
+### Critérios de Aceitação
+- O sistema deve analisar o conteúdo carregado pelo usuário.
+
+- O administrador deve receber uma notificação para revisar o conteúdo.
+
+- O sistema deve exibir uma mensagem de aprovação ou reprovação do conteúdo.
+
+- O chatbot só deve ser ativado após a aprovação do conteúdo.
+
+### gherkin
+Cenário: Analisar conteúdo carregado
+
+  Dado que o usuário carregou materiais para treinamento
+
+  Quando o sistema analisar o conteúdo
+
+  E o administrador aprovar o conteúdo
+
+  Então o chatbot deve ser ativado
+
+  E o usuário deve receber uma notificação de aprovação.
+
+
 ## RN08 – O usuário deve criar uma conta para acessar o sistema.
 - **Descrição:** A criação de conta é obrigatória.
 - **Relacionado a:** RF05, RNF02.
+
+
 
 ## RN09 – O usuário deve escolher um plano para personalizar o chatbot.
 - **Descrição:** A escolha do plano é obrigatória.
