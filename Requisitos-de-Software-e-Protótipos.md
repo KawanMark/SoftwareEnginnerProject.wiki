@@ -2,22 +2,22 @@
 
 O modelo de processo escolhido é o **Scrum**, um framework ágil de desenvolvimento de software. A escolha do Scrum se deve aos seguintes motivos:
 
-## === Flexibilidade ===
+## Flexibilidade 
 * Adaptação rápida a mudanças de requisitos
 
-## === Entregas Frequentes ===
+##  Entregas Frequentes 
 * Sprints de 2-4 semanas
 * Feedback constante
 
-## === Colaboração ===
+## Colaboração 
 * Sprint Reviews regulares
 * Validação contínua
 
-## === Priorização ===
+## Priorização 
 * Product Backlog organizado
 * Começando pelas funcionalidades mais importantes
 
-## === Transparência ===
+## Transparência 
 * Uso de Trello/Jira
 * Acompanhamento em tempo real
 
