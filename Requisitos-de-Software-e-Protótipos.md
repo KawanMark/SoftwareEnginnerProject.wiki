@@ -600,12 +600,38 @@ Cenário: Analisar conteúdo carregado
 - **Descrição:** A criação de conta é obrigatória.
 - **Relacionado a:** RF05, RNF02.
 
+### Critérios de Aceitação
+- O sistema deve permitir que o usuário insira seus dados para cadastro.
+- O sistema deve validar os dados fornecidos pelo usuário.
+- O sistema deve enviar um e-mail de verificação para confirmação da conta.
+- O usuário só deve poder acessar o sistema após a verificação do e-mail.
+
+### gherkin
+Cenário: Criar conta para acessar o sistema
+
+ Dado que o usuário preencheu o formulário de cadastro
+
+ Quando o sistema validar os dados fornecidos
+
+ E enviar um e-mail de verificação
+ 
+ E o usuário confirmar o e-mail
+
+ Então a conta deve ser ativada
+ 
+ E o usuário deve ter acesso ao sistema.
 
 
-## RN09 – O usuário deve escolher um plano para personalizar o chatbot.
-- **Descrição:** A escolha do plano é obrigatória.
-- **Relacionado a:** RF06.
-
-## RN10 – Todo conteúdo carregado para treinamento do chatbot será analisado antes da ativação.
+## RN09 – Todo conteúdo carregado para treinamento do chatbot será analisado antes da ativação.
 - **Descrição:** O conteúdo será revisado para conformidade.
 - **Relacionado a:** RF07, RNF05.
+
+### Critérios de Aceitação
+- O sistema deve analisar todo o conteúdo carregado pelo usuário para treinamento do chatbot.
+
+- O sistema deve exibir uma mensagem de aprovação ou reprovação após a análise do conteúdo.
+
+- O chatbot só deve ser ativado após a aprovação do conteúdo.
+
+
+### gherkin
