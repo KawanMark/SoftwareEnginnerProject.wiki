@@ -635,3 +635,14 @@ Cenário: Criar conta para acessar o sistema
 
 
 ### gherkin
+Cenário: Analisar conteúdo carregado
+
+ Dado que o usuário carregou materiais para treinamento
+
+ Quando o sistema analisar o conteúdo
+
+ E o conteúdo for aprovado
+
+ Então o chatbot deve ser ativado
+
+ E o usuário deve receber uma notificação de aprovação
