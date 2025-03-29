@@ -283,6 +283,62 @@ Cenário: Analisar conteúdo carregado
 
   E o usuário deve receber uma notificação de aprovação.
 
+
+## RF08 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários.
+
+- **Who:**  Usuário  
+- **What:** Compartilhar o chatbot com outros usuários.  
+- **Why:**  Para permitir que múltiplos usuários utilizem o chatbot após a ativação.  
+
+### História de Usuário  
+"Como usuário, eu quero compartilhar o chatbot com outras pessoas após a aprovação do conteúdo, para que elas também possam utilizá-lo."  
+
+### Critérios de Aceitação  
+- O chatbot só pode ser compartilhado após a aprovação e revisão do conteúdo.  
+- O sistema deve permitir que o usuário compartilhe o chatbot aprovado.  
+- O chatbot deve estar visível para todos os usuários que queiram acessa-lo.  
+
+### gherkin  
+
+Cenário: Compartilhar chatbot com outros usuários  
+
+  Dado que o conteúdo do chatbot foi aprovado e revisado  
+  
+  Quando o usuário desejar compartilhar o chatbot  
+  
+  Então o sistema deve permitir a o compartilhamento 
+  
+  E os demais usuários podem ter acesso ao chatbot.  
+ 
+
+## RF09 – Todos os usuários poderão acessar os chatbots compartilhados.
+
+- **Who:**  Usuários  
+
+- **What:** Acessar os chatbots compartilhados por outros usuários.  
+
+- **Why:**  Para permitir que qualquer usuário possa interagir com os chatbots compartilhados, independentemente de quem os tenha compartilhado.  
+
+### História de Usuário  
+"Como usuário, eu quero poder acessar os chatbots compartilhados por outros usuários, para que eu possa interagir com diferentes chatbots disponíveis no sistema."  
+
+### Critérios de Aceitação  
+- Qualquer usuário pode acessar chatbots compartilhados por outros usuários.  
+- O sistema deve garantir que o chatbot esteja disponível para acesso assim que compartilhado.  
+- O sistema deve verificar se o chatbot foi aprovado antes de permitir o acesso.  
+
+### gherkin  
+
+Cenário: Acessar chatbot compartilhado  
+
+  Dado que o chatbot foi aprovado e compartilhado
+  
+  Quando o usuário desejar acessar o chatbot
+
+  Então o sistema deve permitir que o usuário interaja com o chatbot compartilhado
+ 
+  E o usuário deve ter acesso total ao chatbot compartilhado.  
+
 ---
 
 # 5. Requisitos Não Funcionais (RNF)
