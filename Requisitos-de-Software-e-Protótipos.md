@@ -199,8 +199,6 @@ Cenário: Integrar chatbot com WhatsApp
 ### Critérios de Aceitação
 - O sistema deve validar o formato do e-mail.
 
-- A senha deve ter no mínimo 8 caracteres.
-
 - O sistema deve confirmar o cadastro com uma mensagem de sucesso.
 
 - O usuário deve receber um e-mail de confirmação após o cadastro.
