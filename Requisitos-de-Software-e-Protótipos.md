@@ -288,19 +288,19 @@ Cenário: Integrar chatbot com WhatsApp
 
 
 
-## RF08 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários.
+## RF08 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários por meio de um link.
 
 - **Who:**  Usuário  
 - **What:** Compartilhar o chatbot com outros usuários.  
 - **Why:**  Para permitir que múltiplos usuários utilizem o chatbot após a ativação.  
 
 ### História de Usuário  
-"Como usuário, eu quero compartilhar o chatbot com outras pessoas após a aprovação do conteúdo, para que elas também possam utilizá-lo."  
+"Como usuário, eu quero compartilhar o chatbot com outras pessoas, para que elas também possam utilizá-lo."  
 
 ### Critérios de Aceitação  
 - O chatbot só pode ser compartilhado após a aprovação e revisão do conteúdo.  
 - O sistema deve permitir que o usuário compartilhe o chatbot aprovado.  
-- O chatbot deve estar visível para todos os usuários que queiram acessa-lo.  
+- O chatbot deve estar visível para todos os usuários que receberam o link.  
 
 ### gherkin  
 
@@ -310,25 +310,25 @@ Cenário: Compartilhar chatbot com outros usuários
   
   Quando o usuário desejar compartilhar o chatbot  
   
-  Então o sistema deve permitir a o compartilhamento 
+  Então o sistema deve permitir a o compartilhamento por meio de um link 
   
   E os demais usuários podem ter acesso ao chatbot.  
  
 
-## RF09 – Todos os usuários poderão acessar os chatbots compartilhados.
+## RF09 – Todos os usuários que receberão o link poderão acessar os chatbots compartilhados.
 
-- **Who:**  Usuários  
+- **Who:**  Usuários que recebaram o link
 
-- **What:** Acessar os chatbots compartilhados por outros usuários.  
+- **What:** Acessar, por meio do link, os chatbots compartilhados por outros usuários.  
 
-- **Why:**  Para permitir que qualquer usuário possa interagir com os chatbots compartilhados, independentemente de quem os tenha compartilhado.  
+- **Why:**  Para permitir que qualquer usuário que recebeu o link possa interagir com os chatbots compartilhados. 
 
 ### História de Usuário  
-"Como usuário, eu quero poder acessar os chatbots compartilhados por outros usuários, para que eu possa interagir com diferentes chatbots disponíveis no sistema."  
+"Como usuário, eu quero poder acessar os chatbots compartilhados por outros usuários para que eu possa interagir com diferentes chatbots disponíveis no sistema."  
 
 ### Critérios de Aceitação  
-- Qualquer usuário pode acessar chatbots compartilhados por outros usuários.  
-- O sistema deve garantir que o chatbot esteja disponível para acesso assim que compartilhado.  
+- Qualquer usuário que recebeu o link pode acessar chatbots compartilhados por outros usuários.  
+- O sistema deve garantir que o chatbot esteja disponível para acesso assim que o link for compartilhado.  
 - O sistema deve verificar se o chatbot foi aprovado antes de permitir o acesso.  
 
 ### gherkin  
@@ -343,6 +343,74 @@ Cenário: Acessar chatbot compartilhado
  
   E o usuário deve ter acesso total ao chatbot compartilhado.  
 
+
+## RF10 – O sistema deve permitir que usuários vendam seus chatbots
+
+- **Who:** Usuários que criam chatbots  
+
+- **What:** Vender seus chatbots na plataforma  
+
+- **Why:** Para permitir a monetização dos chatbots desenvolvidos e compartilhados pelos usuários  
+
+### História de Usuário  
+"Como criador de chatbot, eu quero poder vender meus chatbots por meio da plataforma para que eu possa monetizar as soluções que desenvolvi."  
+
+### Critérios de Aceitação  
+- O usuário criador deve poder definir um preço para o chatbot.  
+- O sistema deve disponibilizar o chatbot na loja ou seção de venda após aprovação.  
+- Outros usuários devem poder adquirir o chatbot.  
+- O sistema deve registrar a compra e liberar o acesso ao comprador.  
+- O criador deve ter acesso às informações de vendas (quantidade e valor).  
+
+### gherkin  
+
+Cenário: Vender chatbot pela plataforma  
+
+  Dado que o usuário criou um chatbot e definiu um preço  
+
+  E o chatbot foi aprovado pela moderação  
+
+  Quando outro usuário visualizar o chatbot na loja e decidir comprá-lo  
+
+  Então o sistema deve processar a compra  
+
+  E liberar o acesso do chatbot ao comprador  
+
+  E registrar a venda para o criador do chatbot  
+
+
+## RF11 – O sistema deve permitir que usuários comprem chatbots
+
+- **Who:** Usuários que desejam utilizar chatbots criados por outros  
+
+- **What:** Comprar chatbots disponíveis na plataforma  
+
+- **Why:** Para permitir que usuários adquiram soluções prontas e utilizem os chatbots em seus próprios contextos  
+
+### História de Usuário  
+"Como usuário, eu quero poder comprar chatbots criados por outros usuários para que eu possa utilizá-los de acordo com as minhas necessidades."  
+
+### Critérios de Aceitação  
+- O usuário deve conseguir visualizar os chatbots disponíveis para compra na plataforma.  
+- O sistema deve exibir o valor do chatbot antes da confirmação da compra.  
+- O sistema deve processar o pagamento e confirmar a transação.  
+- O sistema deve liberar o acesso ao chatbot imediatamente após a compra.   
+
+### gherkin  
+
+Cenário: Comprar chatbot pela plataforma  
+
+  Dado que existem chatbots disponíveis para compra na plataforma  
+
+  E o usuário está logado no sistema  
+
+  Quando o usuário selecionar um chatbot e confirmar a compra  
+
+  Então o sistema deve processar o pagamento  
+
+  E liberar o acesso ao chatbot adquirido  
+
+  E registrar a compra na conta do usuário  
 
 
 ---
