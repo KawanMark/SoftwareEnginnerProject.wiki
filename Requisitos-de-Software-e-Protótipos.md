@@ -61,133 +61,7 @@ Escolhemos a técnica de **questionários** por ser abrangente e eficiente.
 ---
 # 4. Requisitos Funcionais (RF)
 
-## RF01 – O usuário deverá carregar materiais para o treinamento do seu chatbot personalizado.
-- **Who:** Usuário.
-- **What:** Carregar slides e documentos.
-- **Why:** Para treinar o chatbot com materiais específicos.
-- **Relacionado a:** RN01, RN07.
-### História de Usuário:
-"Como usuário, eu quero carregar slides e documentos para treinar o chatbot, porque isso permite que ele responda às dúvidas dos clientes."
-### Critérios de Aceitação:
-- O sistema deve aceitar arquivos nos formatos PDF, PPT e DOCX.
-- O tamanho máximo do arquivo deve ser 50MB.
-- O sistema deve exibir uma mensagem de confirmação após o upload.
-- O professor deve poder visualizar os arquivos carregados.
-
-### Gherkin:
- Cenário: Carregar materiais para treinamento 
-
-  Dado que o professor está logado no sistema
-
-  E possui permissão para carregar materiais
-
-  Quando ele selecionar o arquivo e clicar em "Enviar"
-
-  E o sistema verificar o formato e o tamanho do arquivo
-
-  Então o arquivo deve ser carregado com sucesso
-
-  E o sistema deve exibir uma mensagem de confirmação.
-
-
-
-## RF02 – O chatbot deverá fornecer respostas automáticas com base nos materiais carregados pelo usuário.
-- **Who:** Usuário.
-- **What:** Receber respostas automáticas.
-- **Why:** Para tirar dúvidas de forma rápida e eficiente.
-- **Relacionado a:** RN02.
-
-### História de Usuário:
-"Como aluno, eu quero receber respostas automáticas do chatbot, porque isso me ajuda a tirar dúvidas de forma rápida e eficiente."
-
-### Critérios de Aceitação
-- O chatbot deve responder em menos de 2 segundos.
-
-- As respostas devem ser baseadas nos materiais carregados pelo professor.
- 
-- O chatbot deve identificar palavras-chave nas perguntas dos alunos.
-
-- O aluno deve poder visualizar a resposta imediatamente.
-
-
-### gherkin
-Cenário: Receber resposta automática
-
-  Dado que o aluno está logado no sistema
-
-  E o chatbot está treinado com materiais
-
-  Quando o aluno fizer uma pergunta
-
-  Então o chatbot deve responder em menos de 2 segundos
-
-  E a resposta deve ser baseada nos materiais carregados.
-
-## RF03 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
-- **Who:** Usuário.
-- **What:** Encaminhar dúvidas complexas.
-- **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
-- **Relacionado a:** RN02.
-
-### História de Usuário:
-"Como aluno, eu quero que o chatbot encaminhe dúvidas complexas para um atendente humano, porque isso garante que questões difíceis sejam resolvidas de forma adequada."
-
-### Critérios de Aceitação
-- O chatbot deve identificar quando uma dúvida é complexa.
-
-- O sistema deve notificar o atendente humano sobre a dúvida.
-
-- O aluno deve receber uma confirmação de que a dúvida foi encaminhada.
-
-- O atendente humano deve poder responder à dúvida em até 24 horas.
-
-### gherkin
-Cenário: Encaminhar dúvida complexa
-
-  Dado que o aluno está logado no sistema
-
-  E o chatbot não consegue responder à dúvida
-
-  Quando o chatbot identificar a dúvida como complexa
-
-  Então ele deve encaminhar a dúvida para um atendente humano
-
-  E o aluno deve receber uma confirmação de encaminhamento.
-
-## RF04 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
-- **Who:** Professor/Empresa.
-- **What:** Integrar o chatbot com WhatsApp, Telegram e Moodle.
-- **Why:** Para oferecer suporte onde os usuários já estão.
-- **Relacionado a:** RN03, RN06, RN07.
-
-### História de Usuário:
-"Como professor, eu quero integrar o chatbot com WhatsApp, Telegram e Moodle, porque isso permite oferecer suporte onde os alunos já estão."
-
-### Critérios de Aceitação
-- O sistema deve permitir a integração com WhatsApp, Telegram e Moodle.
-
-- O chatbot deve funcionar corretamente em todas as plataformas integradas.
-
-- O professor deve poder configurar as integrações de forma simples.
-
-- O sistema deve exibir uma mensagem de confirmação após a integração.
-
-### gherkin
-Cenário: Integrar chatbot com WhatsApp
-
-  Dado que o professor está logado no sistema
-
-  E possui permissão para configurar integrações
-
-  Quando ele selecionar a opção "Integrar com WhatsApp"
-
-  E inserir as credenciais necessárias
-
-  Então o chatbot deve ser integrado com sucesso
-
-  E o sistema deve exibir uma mensagem de confirmação.
-
-## RF05 – O usuário deverá criar uma conta para acessar o sistema.
+## RF01 – O usuário deverá criar uma conta para acessar o sistema.
 - **Who:** Todos os usuários.
 - **What:** Criar uma conta com e-mail e senha.
 - **Why:** Para garantir acesso seguro e personalizado ao sistema.
@@ -217,7 +91,7 @@ Cenário: Criar conta
   E exibir uma mensagem de confirmação.
 
 
-## RF06 – O usuário deverá escolher um plano para personalizar o chatbot.
+## RF02 – O usuário deverá escolher um plano para personalizar o chatbot.
 - **Who:** Professor/Empresa.
 - **What:** Selecionar um plano (ex: Básico, Premium) com diferentes funcionalidades.
 - **Why:** Para oferecer opções de personalização de acordo com as necessidades do cliente.
@@ -250,7 +124,38 @@ Cenário: Escolher plano Premium
 
   E o sistema deve exibir uma mensagem de confirmação.
 
-## RF07 – O usuário deverá receber uma confirmação após a análise de conteúdo.
+
+## RF03 – O usuário deverá carregar materiais para o treinamento do seu chatbot personalizado.
+- **Who:** Usuário.
+- **What:** Carregar slides e documentos.
+- **Why:** Para treinar o chatbot com materiais específicos.
+- **Relacionado a:** RN01, RN07.
+### História de Usuário:
+"Como usuário, eu quero carregar slides e documentos para treinar o chatbot, porque isso permite que ele responda às dúvidas dos clientes."
+### Critérios de Aceitação:
+- O sistema deve aceitar arquivos nos formatos PDF, PPT e DOCX.
+- O tamanho máximo do arquivo deve ser 50MB.
+- O sistema deve exibir uma mensagem de confirmação após o upload.
+- O professor deve poder visualizar os arquivos carregados.
+
+### Gherkin:
+ Cenário: Carregar materiais para treinamento 
+
+  Dado que o professor está logado no sistema
+
+  E possui permissão para carregar materiais
+
+  Quando ele selecionar o arquivo e clicar em "Enviar"
+
+  E o sistema verificar o formato e o tamanho do arquivo
+
+  Então o arquivo deve ser carregado com sucesso
+
+  E o sistema deve exibir uma mensagem de confirmação.
+
+
+
+## RF04 – O usuário deverá receber uma confirmação após a análise de conteúdo.
 - **Who:** Usuário.
 - **What:** Receber uma notificação de que o conteúdo foi aprovado ou reprovado.
 - **Why:** Para garantir transparência no processo de ativação do chatbot.
@@ -280,6 +185,107 @@ Cenário: Analisar conteúdo carregado
   Então o chatbot deve ser ativado
 
   E o usuário deve receber uma notificação de aprovação.
+
+
+## RF05 – O chatbot deverá fornecer respostas automáticas com base nos materiais carregados pelo usuário.
+- **Who:** Usuário.
+- **What:** Receber respostas automáticas.
+- **Why:** Para tirar dúvidas de forma rápida e eficiente.
+- **Relacionado a:** RN02.
+
+### História de Usuário:
+"Como aluno, eu quero receber respostas automáticas do chatbot, porque isso me ajuda a tirar dúvidas de forma rápida e eficiente."
+
+### Critérios de Aceitação
+- O chatbot deve responder em menos de 2 segundos.
+
+- As respostas devem ser baseadas nos materiais carregados pelo professor.
+ 
+- O chatbot deve identificar palavras-chave nas perguntas dos alunos.
+
+- O aluno deve poder visualizar a resposta imediatamente.
+
+
+### gherkin
+Cenário: Receber resposta automática
+
+  Dado que o aluno está logado no sistema
+
+  E o chatbot está treinado com materiais
+
+  Quando o aluno fizer uma pergunta
+
+  Então o chatbot deve responder em menos de 2 segundos
+
+  E a resposta deve ser baseada nos materiais carregados.
+
+## RF06 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
+- **Who:** Usuário.
+- **What:** Encaminhar dúvidas complexas.
+- **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
+- **Relacionado a:** RN02.
+
+### História de Usuário:
+"Como aluno, eu quero que o chatbot encaminhe dúvidas complexas para um atendente humano, porque isso garante que questões difíceis sejam resolvidas de forma adequada."
+
+### Critérios de Aceitação
+- O chatbot deve identificar quando uma dúvida é complexa.
+
+- O sistema deve notificar o atendente humano sobre a dúvida.
+
+- O aluno deve receber uma confirmação de que a dúvida foi encaminhada.
+
+- O atendente humano deve poder responder à dúvida em até 24 horas.
+
+### gherkin
+Cenário: Encaminhar dúvida complexa
+
+  Dado que o aluno está logado no sistema
+
+  E o chatbot não consegue responder à dúvida
+
+  Quando o chatbot identificar a dúvida como complexa
+
+  Então ele deve encaminhar a dúvida para um atendente humano
+
+  E o aluno deve receber uma confirmação de encaminhamento.
+
+## RF07 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
+- **Who:** Professor/Empresa.
+- **What:** Integrar o chatbot com WhatsApp, Telegram e Moodle.
+- **Why:** Para oferecer suporte onde os usuários já estão.
+- **Relacionado a:** RN03, RN06, RN07.
+
+### História de Usuário:
+"Como professor, eu quero integrar o chatbot com WhatsApp, Telegram e Moodle, porque isso permite oferecer suporte onde os alunos já estão."
+
+### Critérios de Aceitação
+- O sistema deve permitir a integração com WhatsApp, Telegram e Moodle.
+
+- O chatbot deve funcionar corretamente em todas as plataformas integradas.
+
+- O professor deve poder configurar as integrações de forma simples.
+
+- O sistema deve exibir uma mensagem de confirmação após a integração.
+
+### gherkin
+Cenário: Integrar chatbot com WhatsApp
+
+  Dado que o professor está logado no sistema
+
+  E possui permissão para configurar integrações
+
+  Quando ele selecionar a opção "Integrar com WhatsApp"
+
+  E inserir as credenciais necessárias
+
+  Então o chatbot deve ser integrado com sucesso
+
+  E o sistema deve exibir uma mensagem de confirmação.
+
+
+
+
 
 
 ## RF08 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários.
@@ -336,6 +342,8 @@ Cenário: Acessar chatbot compartilhado
   Então o sistema deve permitir que o usuário interaja com o chatbot compartilhado
  
   E o usuário deve ter acesso total ao chatbot compartilhado.  
+
+
 
 ---
 
