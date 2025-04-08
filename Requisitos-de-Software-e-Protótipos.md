@@ -34,9 +34,6 @@ O modelo de processo escolhido é o **Scrum**, um framework ágil de desenvolvim
 ## Empresas
 - **Impacto:** Automatizam o atendimento ao cliente, reduzindo custos e aumentando a eficiência operacional.
 
-## Equipe de Desenvolvimento
-- **Impacto:** Responsável por implementar e manter o sistema, garantindo a qualidade e a funcionalidade do produto.
-
 ---
 
 # 3. Técnica de Coleta de Requisitos
