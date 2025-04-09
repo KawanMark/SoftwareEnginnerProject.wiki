@@ -362,7 +362,7 @@ Cenário: Integrar chatbot com WhatsApp
 
 
 
-## RF10 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários por meio de um link.
+## RF10 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários por meio de um email.
 
 - **Who:**  Usuário  
 - **What:** Compartilhar o chatbot com outros usuários.  
@@ -374,7 +374,7 @@ Cenário: Integrar chatbot com WhatsApp
 ### Critérios de Aceitação  
 - O chatbot só pode ser compartilhado após a aprovação e revisão do conteúdo.  
 - O sistema deve permitir que o usuário compartilhe o chatbot aprovado.  
-- O chatbot deve estar visível para todos os usuários que receberam o link.  
+- O chatbot deve estar visível para todos os usuários que receberam o email.  
 
 ### gherkin  
 
@@ -384,26 +384,26 @@ Cenário: Compartilhar chatbot com outros usuários
   
   Quando o usuário desejar compartilhar o chatbot  
   
-  Então o sistema deve permitir a o compartilhamento por meio de um link 
+  Então o sistema deve permitir a o compartilhamento por meio de um email 
   
   E os demais usuários podem ter acesso ao chatbot.  
  
 
-## RF11 – Todos os usuários que receberão o link poderão acessar os chatbots compartilhados.
+## RF11 – Todos os usuários que receberam o emal poderão acessar os chatbots compartilhados.
 
-- **Who:**  Usuários que recebaram o link
+- **Who:**  Usuários que recebaram o email de compartilhamento do chatbot
 
-- **What:** Acessar, por meio do link, os chatbots compartilhados por outros usuários.  
+- **What:** Acessar, por meio do email, os chatbots compartilhados por outros usuários.  
 
-- **Why:**  Para permitir que qualquer usuário que recebeu o link possa interagir com os chatbots compartilhados. 
+- **Why:**  Para permitir que qualquer usuário que recebeu o email possa interagir com os chatbots compartilhados. 
 
 ### História de Usuário  
 "Como usuário, eu quero poder acessar os chatbots compartilhados por outros usuários para que eu possa interagir com diferentes chatbots disponíveis no sistema."  
 
 ### Critérios de Aceitação  
-- Qualquer usuário que recebeu o link pode acessar chatbots compartilhados por outros usuários.  
-- O sistema deve garantir que o chatbot esteja disponível para acesso assim que o link for compartilhado.  
-- O sistema deve verificar se o chatbot foi aprovado antes de permitir o acesso.  
+- Qualquer usuário que recebeu o email pode acessar chatbots compartilhados por outros usuários.  
+- O sistema deve garantir que o chatbot esteja disponível para acesso assim que o email for compartilhado.  
+ 
 
 ### gherkin  
 
