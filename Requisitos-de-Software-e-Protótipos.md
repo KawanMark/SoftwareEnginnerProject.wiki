@@ -699,7 +699,7 @@ Cenário: Encaminhamento para atendente humano
 
   E o usuário notificado sobre o prazo
 
-## RN03 – O pagamento do plano deve ser confirmado antes da ativação do chatbot.
+## RN03 – O pagamento dos planos empresarial e profissional devem ser confirmados antes da ativação do chatbot.
 - **Descrição:** O chatbot só é ativado após a confirmação do pagamento.
 - **Relacionado a:** RF04, RF05, RF06, RNF01, RNF04.
 
