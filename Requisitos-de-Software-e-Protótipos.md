@@ -141,9 +141,8 @@ Cenário: Escolher plano Premium
 - O sistema deve notificar o usuário com uma mensagem de confirmação do upgrade.  
 - O novo plano deve estar disponível imediatamente após a confirmação do pagamento.
 
-### Cenário de Uso (Gherkin)
 
-###gherkin
+### gherkin
 Cenário: Realizar upgrade do plano Básico para o Premium
 
   Dado que o professor está logado no sistema
