@@ -90,15 +90,15 @@ Cenário: Criar conta
 
 ## RF02 – O usuário deverá escolher um plano para personalizar o chatbot.
 - **Who:** Professor/Empresa.
-- **What:** Selecionar um plano (ex: Básico, Premium) com diferentes funcionalidades.
+- **What:** Selecionar um plano com diferentes funcionalidades.
 - **Why:** Para oferecer opções de personalização de acordo com as necessidades do cliente.
 - **Relacionado a:** RN03, RN07, RN09.
 
 ### História de Usuário:
-"Como professor, eu quero escolher um plano (Básico ou Premium) para personalizar o chatbot, porque isso me permite ter funcionalidades adequadas às minhas necessidades."
+"Como professor, eu quero escolher um plano para personalizar o chatbot, porque isso me permite ter funcionalidades adequadas às minhas necessidades."
 
 ### Critérios de Aceitação
-- O sistema deve exibir os planos disponíveis (Básico e Premium).
+- O sistema deve exibir os planos disponíveis.
 
 - O usuário deve poder selecionar um plano antes de ativar o chatbot.
 
@@ -107,17 +107,17 @@ Cenário: Criar conta
 - O chatbot deve ser ativado após a confirmação do pagamento.
 
 ### gherkin
-Cenário: Escolher plano Premium
+Cenário: Escolher plano
 
   Dado que o professor está logado no sistema
 
   E deseja personalizar o chatbot
 
-  Quando ele selecionar o plano Premium
+  Quando ele selecionar o plano
 
   E confirmar o pagamento
 
-  Então o chatbot deve ser ativado com as funcionalidades do plano Premium
+  Então o chatbot deve ser ativado com as funcionalidades do plano escolhido
 
   E o sistema deve exibir uma mensagem de confirmação.
 
