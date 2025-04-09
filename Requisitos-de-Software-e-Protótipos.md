@@ -106,7 +106,7 @@ Cenário: Criar conta
 
 - O chatbot deve ser ativado após a confirmação do pagamento.
 
-### Cenário de Uso (Gherkin)
+### gherkin
 Cenário: Escolher plano Premium
 
   Dado que o professor está logado no sistema
@@ -122,7 +122,84 @@ Cenário: Escolher plano Premium
   E o sistema deve exibir uma mensagem de confirmação.
 
 
-## RF03 – O usuário deverá carregar materiais para o treinamento do seu chatbot personalizado.
+## RF03 – O usuário poderá fazer upgrade do seu plano a qualquer momento.
+
+- **Who:** Usuario.  
+- **What:** Realizar upgrade de plano.  
+- **Why:** Para que o usuário possa acessar novas funcionalidades conforme suas necessidades evoluírem.  
+- **Relacionado a:** RF02.
+
+### História de Usuário:
+
+"Como professor, eu quero poder fazer upgrade do meu plano a qualquer momento, para desbloquear mais funcionalidades conforme minha demanda crescer."
+
+### Critérios de Aceitação
+
+- O sistema deve exibir a opção de upgrade.  
+- O sistema deve informar as funcionalidades adicionais dos demais planos.  
+- O upgrade só será efetivado após a confirmação do pagamento.  
+- O sistema deve notificar o usuário com uma mensagem de confirmação do upgrade.  
+- O novo plano deve estar disponível imediatamente após a confirmação do pagamento.
+
+### Cenário de Uso (Gherkin)
+
+###gherkin
+Cenário: Realizar upgrade do plano Básico para o Premium
+
+  Dado que o professor está logado no sistema
+
+  E possui atualmente o plano Básico
+
+  Quando ele acessar a opção de upgrade de plano
+
+  E confirmar o pagamento
+
+  Então o sistema deve atualizar o plano do professor
+
+  E exibir uma mensagem de confirmação do upgrade
+
+  E o chatbot deve ser atualizado com as funcionalidades do plano escolhido
+
+
+## RF04 – O usuário poderá cancelar seu plano atual e retornar ao plano gratuito.
+
+- **Who:** Usuario.  
+- **What:** Cancelar o plano atual e retornar ao plano gratuito.  
+- **Why:** Para permitir que o usuário tenha flexibilidade e controle sobre sua assinatura conforme suas necessidades.  
+- **Relacionado a:** RF02, RF03.
+
+### História de Usuário:
+
+"Como professor, eu quero poder cancelar meu plano e voltar para o plano gratuito, caso eu não precise mais das funcionalidades avançadas."
+
+### Critérios de Aceitação
+
+- O sistema deve exibir a opção de cancelamento de plano.  
+- O sistema deve solicitar confirmação antes de realizar o cancelamento.  
+- Após o cancelamento, o usuário deve ser migrado imediatamente para o plano gratuito.  
+- O sistema deve notificar o usuário com uma mensagem de confirmação do cancelamento.  
+- As funcionalidades do plano anterior devem ser desativadas após o cancelamento.
+
+### Gherkin
+
+Cenário: Cancelar o plano Premium e retornar ao plano gratuito
+
+  Dado que o professor está logado no sistema
+
+  E possui atualmente o plano Premium
+
+  Quando ele acessar a opção de cancelamento de plano
+
+  E confirmar o cancelamento
+
+  Então o sistema deve migrar o usuário para o plano gratuito
+
+  E desativar as funcionalidades do plano Premium
+
+  E o sistema deve exibir uma mensagem de confirmação do cancelamento
+
+
+## RF05 – O usuário deverá carregar materiais para o treinamento do seu chatbot personalizado.
 - **Who:** Usuário.
 - **What:** Carregar slides e documentos.
 - **Why:** Para treinar o chatbot com materiais específicos.
@@ -152,7 +229,7 @@ Cenário: Escolher plano Premium
 
 
 
-## RF04 – O usuário deverá receber uma confirmação após a análise de conteúdo.
+## RF06 – O usuário deverá receber uma confirmação após a análise de conteúdo.
 - **Who:** Usuário.
 - **What:** Receber uma notificação de que o conteúdo foi aprovado ou reprovado.
 - **Why:** Para garantir transparência no processo de ativação do chatbot.
@@ -184,7 +261,7 @@ Cenário: Analisar conteúdo carregado
   E o usuário deve receber uma notificação de aprovação.
 
 
-## RF05 – O chatbot deverá fornecer respostas automáticas com base nos materiais carregados pelo usuário.
+## RF07 – O chatbot deverá fornecer respostas automáticas com base nos materiais carregados pelo usuário.
 - **Who:** Usuário.
 - **What:** Receber respostas automáticas.
 - **Why:** Para tirar dúvidas de forma rápida e eficiente.
@@ -216,7 +293,8 @@ Cenário: Receber resposta automática
 
   E a resposta deve ser baseada nos materiais carregados.
 
-## RF06 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
+
+## RF08 – O chatbot deverá encaminhar dúvidas complexas para um atendente humano.
 - **Who:** Usuário.
 - **What:** Encaminhar dúvidas complexas.
 - **Why:** Para garantir que questões difíceis sejam resolvidas por um humano.
@@ -247,7 +325,7 @@ Cenário: Encaminhar dúvida complexa
 
   E o aluno deve receber uma confirmação de encaminhamento.
 
-## RF07 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
+## RF09 – O usuário deverá integrar-se com plataformas como WhatsApp, Telegram e Moodle.
 - **Who:** Professor/Empresa.
 - **What:** Integrar o chatbot com WhatsApp, Telegram e Moodle.
 - **Why:** Para oferecer suporte onde os usuários já estão.
@@ -285,7 +363,7 @@ Cenário: Integrar chatbot com WhatsApp
 
 
 
-## RF08 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários por meio de um link.
+## RF10 – O sistema deve permitir que o usuário compartilhe o chatbot com outros usuários por meio de um link.
 
 - **Who:**  Usuário  
 - **What:** Compartilhar o chatbot com outros usuários.  
@@ -312,7 +390,7 @@ Cenário: Compartilhar chatbot com outros usuários
   E os demais usuários podem ter acesso ao chatbot.  
  
 
-## RF09 – Todos os usuários que receberão o link poderão acessar os chatbots compartilhados.
+## RF11 – Todos os usuários que receberão o link poderão acessar os chatbots compartilhados.
 
 - **Who:**  Usuários que recebaram o link
 
@@ -341,7 +419,7 @@ Cenário: Acessar chatbot compartilhado
   E o usuário deve ter acesso total ao chatbot compartilhado.  
 
 
-## RF10 – O sistema deve permitir que usuários vendam seus chatbots
+## RF12 – O sistema deve permitir que usuários vendam seus chatbots
 
 - **Who:** Usuários que criam chatbots  
 
@@ -376,7 +454,7 @@ Cenário: Vender chatbot pela plataforma
   E registrar a venda para o criador do chatbot  
 
 
-## RF11 – O sistema deve permitir que usuários comprem chatbots
+## RF13 – O sistema deve permitir que usuários comprem chatbots
 
 - **Who:** Usuários que desejam utilizar chatbots criados por outros  
 
