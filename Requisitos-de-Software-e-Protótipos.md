@@ -487,6 +487,34 @@ Cenário: Comprar chatbot pela plataforma
   E registrar a compra na conta do usuário  
 
 
+## RF14 – O sistema deve permitir que o usuário saia do aplicativo
+
+- **Who:** Usuários logados no sistema  
+- **What:** Sair do aplicativo  
+- **Why:** Para garantir a segurança e privacidade dos dados do usuário ao encerrar a sessão  
+
+### História de Usuário  
+"Como usuário, eu quero poder sair do aplicativo para garantir que meus dados fiquem protegidos e minha sessão seja encerrada corretamente."
+
+### Critérios de Aceitação  
+- O sistema deve apresentar uma opção visível de logout para o usuário logado  
+- Ao selecionar a opção de logout, a sessão do usuário deve ser encerrada  
+- O sistema deve redirecionar o usuário para a tela de login após o logout  
+
+### Gherkin  
+Cenário: Sair do aplicativo
+
+  Dado que o usuário está logado no sistema
+
+  Quando o usuário selecionar a opção de logout
+
+  Então o sistema deve encerrar a sessão atual
+
+  E redirecionar o usuário para a tela de login
+
+  E garantir que nenhum dado da sessão anterior permaneça armazenado
+
+
 ---
 
 # 5. Requisitos Não Funcionais (RNF)
